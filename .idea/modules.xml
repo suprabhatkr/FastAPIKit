@@ -3,6 +3,8 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/FastAPIUdemy.iml" filepath="$PROJECT_DIR$/.idea/FastAPIUdemy.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/backendbasics.iml" filepath="$PROJECT_DIR$/.idea/backendbasics.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/chai-code.iml" filepath="$PROJECT_DIR$/.idea/chai-code.iml" />
     </modules>
   </component>
 </project>
